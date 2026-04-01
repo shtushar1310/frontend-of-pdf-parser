@@ -1,0 +1,23 @@
+ASHU
+Portfolio Resume Placeholder
+
+SUMMARY
+Creative frontend designer focused on premium portfolio experiences, responsive interfaces, and elegant storytelling-led websites.
+
+CORE STRENGTHS
+- React portfolio websites
+- Responsive UI systems
+- Motion-led interaction design
+- Conversion-focused contact experiences
+
+PROJECT HIGHLIGHTS
+- Designed and built a multi-page React portfolio with home, about, projects, and contact pages.
+- Created an elegant UI direction with layered gradients, premium typography, and subtle motion effects.
+- Wired a contact form flow that can send enquiries directly to the owner's inbox through FormSubmit.
+
+CONTACT
+Email: replace-with-your-email@example.com
+Location: India
+
+NOTE
+Replace this file with your real PDF resume whenever you are ready. The website download button already points here.
